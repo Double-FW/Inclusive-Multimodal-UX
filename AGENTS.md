@@ -91,3 +91,7 @@ Agents may retrieve sources, structure questions, draft options, and analyse evi
 Keep personal data, credentials, identifiable customer records, raw recordings, and transcripts out of this public repository. Minimise and de-identify evidence; use approved access-controlled storage where necessary.
 
 Before proposing an edit, check for broken or non-public links, duplicated or contradictory material, unsupported universal or causal claims, truncation, and provenance. Preserve attribution and source-specific licence terms; this repository’s MIT licence does not relicense linked content. Keep audit and test reports out of the repository unless explicitly requested.
+
+## Agentic experience
+
+For agentic interactions spanning input, output, devices and contexts, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. Check that status, approval, challenge and recovery remain usable when someone changes input, output or chosen support. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
