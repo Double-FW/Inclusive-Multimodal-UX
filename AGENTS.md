@@ -35,6 +35,18 @@ agent_policy:
 
 # Agent Guidance: Inclusive Multimodal UX
 
+## Relationship with Design Thinking
+
+[Design Thinking](https://github.com/Double-FW/Design_Thinking) brings together the design knowledge from this and four related Double FW repositories. Its [nineteen editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) set the agreed direction; its consolidated guidance remains draft for review until explicitly approved. This repository retains its standalone role and existing publication routes. Once the relevant consolidated guidance is approved, prefer it for current general design decisions; retain this repository for its original sources and specialist context. Preserve version-pinned provenance and do not count duplicated material as independent evidence.
+
+Related consolidated guides (review only):
+
+- [Multimodal methodology](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md)
+- [Research and collective personas](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/research-and-co-design/research-planning-and-participation.md)
+- [Experience quality](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md)
+
+For agent and retrieval use: check the current approval state and scope; do not mix review drafts or historical sources into approved production retrieval. Respect the [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Principles) authority and terminology framework, independent specialist owners and actual delegated decision rights. Keep emotional, functional and technical quality distinct and complementary. Compare defined dimensions; establish equivalence only with appropriate scoped evidence. Autonomy is the ability to make and control choices; independence concerns doing something without help. Chosen assistance can preserve autonomy. Algorithmic or simulated opinions are not new human evidence. A data-driven collective persona can express actual, adequately covered research results, with segment context, uncertainty and privacy safeguards; it cannot independently verify a new experience. No authority to publish, change services or accept risk is granted by this alignment.
+
 ## Purpose and source routing
 
 Use this repository for general design questions about experiences across sensory, input, and output modes, devices, and contexts. It is design guidance, not a legal interpretation, conformance result, or substitute for research with people.

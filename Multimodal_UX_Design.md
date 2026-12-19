@@ -1,5 +1,7 @@
 # Inclusive Multimodal UX Design
 
+> **Editorial alignment:** This standalone guide retains its original purpose. See the [agreed Design Thinking editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) and related consolidated guidance (draft for review): [DT-03](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/human-reality/needs-preferences-and-context.md), [DT-06](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md), [DT-09](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/comparative-evaluation/comparing-design-approaches.md), [DT-16](https://github.com/Double-FW/Design_Thinking/blob/main/applications/web-and-mobile/experience-application.md), [DT-18](https://github.com/Double-FW/Design_Thinking/blob/main/applications/media-and-connected-products/experience-application.md), [DT-19](https://github.com/Double-FW/Design_Thinking/blob/main/applications/immersive-and-spatial-experiences/experience-application.md). Do not treat the draft links as approved production guidance or independent supporting evidence.
+
 ## Purpose
 
 Multimodal UX considers how people perceive information and control experiences through different senses, inputs, devices, and contexts. The design aim is for meaning, choice, state, and task progress to remain available when a person uses a different mode or changes mode during a task.
@@ -24,7 +26,7 @@ For each task, identify:
 - what feedback tells them the action worked;
 - what they need to recover, correct, or change their mind.
 
-Then map which available channels can carry that meaning. Aim for comparable access to essential information and actions across relevant modes rather than mechanically duplicating every signal. Define any claim of equivalence against an explicit criterion and supporting evidence. Synchronise alternatives when timing is part of the meaning.
+Then map which available channels can carry that meaning. Aim for equivalent access to essential information and actions across relevant modes rather than mechanically duplicating every signal. Define any claim of equivalence against an explicit criterion and supporting evidence. Synchronise alternatives when timing is part of the meaning.
 
 Examples include captions or visual indicators for sound, spoken or tactile access to visual information, and keyboard or voice alternatives to touch gestures. Alternatives must preserve the task’s purpose and important context.
 
