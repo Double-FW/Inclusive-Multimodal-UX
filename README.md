@@ -1,5 +1,15 @@
 # Inclusive Multimodal UX
 
+## Relationship with Design Thinking
+
+[Design Thinking](https://github.com/Double-FW/Design_Thinking) brings together the design knowledge from this and four related Double FW repositories. Its [nineteen editorial decisions](https://github.com/Double-FW/Design_Thinking/blob/main/planning/Editorial_Decisions_and_Resolutions.md) set the agreed direction; its consolidated guidance remains draft for review until explicitly approved. This repository retains its standalone role and existing publication routes. Once the relevant consolidated guidance is approved, prefer it for current general design decisions; retain this repository for its original sources and specialist context. Preserve version-pinned provenance and do not count duplicated material as independent evidence.
+
+Related consolidated guides (review only):
+
+- [Multimodal methodology](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md)
+- [Research and collective personas](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/research-and-co-design/research-planning-and-participation.md)
+- [Experience quality](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/experience-quality/three-dimensions-and-pours.md)
+
 Guidance for designing experiences that people can perceive, understand, and control across relevant input and output modes, devices, and contexts.
 
 ## Purpose and scope
